@@ -12,7 +12,7 @@
  */
 
 // true = the OLD app (Sheet as database) still works. false = only the backup doors are open.
-var LEGACY_API = true;
+var LEGACY_API = false;
 
 var SCHEMA = {
   Professors: ['id', 'name', 'university', 'field', 'email', 'lab_url', 'scholar_url', 'has_funding', 'deadline', 'notes', 'added_by', 'created_at', 'updated_at', 'deleted'],
